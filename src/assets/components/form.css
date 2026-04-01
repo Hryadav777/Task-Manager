@@ -1,0 +1,127 @@
+
+.form-container {
+    width: 280px;
+    height: 340px;
+    background-color: #ffffff;
+    position: absolute;
+    top: 20%;
+    right: 32%;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.form-container label {
+    font-size: 12px;
+    color: #626262;
+}
+
+.form-container input,
+textarea,
+select {
+    font-size: 12px;
+    color: hsl(0, 0%, 0%);
+    padding: 3px 5px;
+    border: none;
+    background-color: #f4f4f4;
+    border-radius: 2px;
+    outline: 1px solid #d8d8d8;
+}
+
+
+.form-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px;
+}
+
+.form-head h3 {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.form-head button {
+    font-weight: 500;
+    font-size: 16px;
+    background-color: transparent;
+    border: none;
+}
+
+.form-head button:hover {
+    color: #3DAEAF;
+}
+
+
+
+.title {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    margin-bottom: 5px;
+    padding: 5px;
+}
+
+
+.discription {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    margin-bottom: 5px;
+    padding: 5px;
+}
+
+.priority {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    margin-bottom: 5px;
+    padding: 5px;
+}
+
+.due-date {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    margin-bottom: 5px;
+    padding: 5px;
+}
+
+.form-btns {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: left;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    padding: 5px;
+}
+
+.form-btns button {
+    width: 100px;
+    font-size: 15px;
+    padding: 5px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    background-color: #3DAEAF;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.form-btns button:hover {
+    transform: scale(1.05);
+    /* slightly enlarges on hover */
+}
